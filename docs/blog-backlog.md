@@ -11,6 +11,6 @@ One post per week, top to bottom. Tick a topic and add the slug when its draft i
 - [x] Rate limiting: token bucket vs sliding window → `rate-limiting-token-bucket-sliding-window`
 - [ ] gRPC deadlines and cancellation propagation
 - [ ] Cache stampedes and how to stop them
-- [ ] Consistent hashing, visually
+- [x] Consistent hashing, visually → `consistent-hashing`
 - [ ] Observability basics: RED/USE metrics, structured logs, traces
 - [ ] Zero-downtime schema changes with expand/contract
