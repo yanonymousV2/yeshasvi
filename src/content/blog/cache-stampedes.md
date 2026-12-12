@@ -3,7 +3,7 @@ title: "Cache stampedes: what happens when a hot key expires"
 description: "When a popular cache entry expires, every request that arrives before it's rebuilt goes to the database at once. Here's how request coalescing, stale-while-revalidate, probabilistic early expiration, TTL jitter and a Redis lock each prevent that, with tested Go code."
 pubDate: 2026-11-29
 tags: [caching, go, redis, reliability, performance, concurrency]
-draft: true
+draft: false
 ---
 
 A product page is served from a cache. The query behind it takes 50 ms, the cached copy lives for 60 seconds, and the page gets a thousand requests a second. The database sees one query a minute for it and is mostly idle.
