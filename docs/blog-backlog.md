@@ -23,7 +23,7 @@ Each topic is tagged **theme · length · main language**. The order rotates thr
 
 ## Up next
 
-- [ ] Postgres MVCC: why a table grows when you only run UPDATEs, and what VACUUM does (*internals · long · SQL*)
+- [x] Postgres MVCC: why a table grows when you only run UPDATEs, and what VACUUM does (*internals · long · SQL*) → `postgres-mvcc-vacuum`
 - [ ] Sessions vs JWTs: what you give up with stateless tokens (*security · short · TypeScript*)
 - [ ] Graceful shutdown on Kubernetes: SIGTERM, readiness probes and the endpoints race (*infra · long · Go + YAML*)
 - [ ] REST, gRPC or GraphQL: choosing by who calls you (*architecture · short · diagrams*)
