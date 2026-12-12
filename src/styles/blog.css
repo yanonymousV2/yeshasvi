@@ -36,8 +36,8 @@
 .prose hr { border: 0; border-top: 1px dashed var(--line-strong); margin: 2.4em 0; }
 .prose img { max-width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }
 /* Diagrams: inline SVG drawn with currentColor and var(--accent), so they follow every style */
-.prose figure { margin: 2em 0 0; padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-sunk); color: var(--ink); }
-.prose figure svg { display: block; width: 100%; height: auto; overflow: visible; }
+.prose figure { margin: 2em 0 0; padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-sunk); color: var(--ink); overflow-x: auto; }
+.prose figure svg { display: block; width: 100%; min-width: 520px; height: auto; overflow: visible; } /* scrolls on phones instead of shrinking the labels */
 .prose figure svg text { font-family: var(--mono); fill: currentColor; }
 .prose figcaption { margin-top: 14px; font: 13px/1.5 var(--mono); color: var(--ink-3); }
 .prose table { width: 100%; border-collapse: collapse; font-size: 15px; display: block; overflow-x: auto; }
