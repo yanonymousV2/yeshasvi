@@ -3,7 +3,7 @@ title: "gRPC deadlines and cancellation: making every hop give up together"
 description: "A client that times out doesn't stop the work it started three services away, unless every hop passes its deadline and cancellation along. Here's how gRPC carries deadlines on the wire, where propagation breaks, and a tested Go implementation."
 pubDate: 2026-11-22
 tags: [grpc, go, reliability, distributed-systems]
-draft: true
+draft: false
 ---
 
 A mobile app calls `GetProfile` on a user service with a 2-second deadline. The user service calls a billing service to fetch recent transactions, and billing runs a slow database query.
