@@ -3,7 +3,7 @@ title: "Consistent hashing, visually: adding a node without moving every key"
 description: "With hash(key) % N, adding one cache server sends about 80% of keys to a different server. Consistent hashing moves only the keys the new server takes over. Here's how the ring works, drawn from real output, with tested Go code and the trade-offs against rendezvous, jump hash and fixed slots."
 pubDate: 2026-12-06
 tags: [distributed-systems, caching, go, load-balancing, hashing]
-draft: true
+draft: false
 ---
 
 A service keeps sessions in four cache servers. To pick a server for a key it does the obvious thing:
