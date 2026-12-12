@@ -35,6 +35,11 @@
 .prose blockquote { margin-left: 0; padding: 4px 0 4px 18px; border-left: 3px solid var(--accent); color: var(--ink); font-style: italic; }
 .prose hr { border: 0; border-top: 1px dashed var(--line-strong); margin: 2.4em 0; }
 .prose img { max-width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }
+/* Diagrams: inline SVG drawn with currentColor and var(--accent), so they follow every style */
+.prose figure { margin: 2em 0 0; padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-sunk); color: var(--ink); }
+.prose figure svg { display: block; width: 100%; height: auto; overflow: visible; }
+.prose figure svg text { font-family: var(--mono); fill: currentColor; }
+.prose figcaption { margin-top: 14px; font: 13px/1.5 var(--mono); color: var(--ink-3); }
 .prose table { width: 100%; border-collapse: collapse; font-size: 15px; display: block; overflow-x: auto; }
 .prose th, .prose td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); }
 .prose th { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); }
