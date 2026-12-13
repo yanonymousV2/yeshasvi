@@ -24,7 +24,7 @@ Each topic is tagged **theme · length · main language**. The order rotates thr
 ## Up next
 
 - [x] Postgres MVCC: why a table grows when you only run UPDATEs, and what VACUUM does (*internals · long · SQL*) → `postgres-mvcc-vacuum`
-- [ ] Sessions vs JWTs: what you give up with stateless tokens (*security · short · TypeScript*)
+- [x] Sessions vs JWTs: what you give up with stateless tokens (*security · short · TypeScript*) → `sessions-vs-jwts`
 - [ ] Graceful shutdown on Kubernetes: SIGTERM, readiness probes and the endpoints race (*infra · long · Go + YAML*)
 - [ ] REST, gRPC or GraphQL: choosing by who calls you (*architecture · short · diagrams*)
 - [ ] What happens in a TLS 1.3 handshake (*internals · long · diagrams + openssl*)
